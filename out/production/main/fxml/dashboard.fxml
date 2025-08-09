@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controller.DashboardController"
+            prefWidth="500" prefHeight="400" styleClass="anchor-pane">
+    <children>
+        <Label fx:id="welcomeLabel" layoutX="20" layoutY="20" styleClass="title-label"/>
+
+        <Button text="Log Water" layoutX="20" layoutY="70" onAction="#logWater" styleClass="button"/>
+        <Button text="Start Sleep" layoutX="130" layoutY="70" onAction="#startSleep" styleClass="button"/>
+        <Button text="End Sleep" layoutX="240" layoutY="70" onAction="#endSleep" styleClass="button"/>
+        <Button text="View Water Log" layoutX="350" layoutY="70" onAction="#viewWaterLog" styleClass="button"/>
+        <Button text="Medicine" layoutX="20" layoutY="340" onAction="#manageMedicines" styleClass="button"/>
+
+
+        <TextArea fx:id="outputArea" layoutX="20" layoutY="120" prefWidth="460" prefHeight="200" editable="false" styleClass="text-area"/>
+
+        <Button text="Logout" layoutX="400" layoutY="340" onAction="#logout" styleClass="button logout-button"/>
+    </children>
+</AnchorPane>

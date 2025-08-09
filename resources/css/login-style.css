@@ -1,0 +1,68 @@
+/* Root pane background */
+.anchor-pane {
+    -fx-background-color: linear-gradient(to bottom right, #141414, #2e2e2e);
+}
+
+/* Title label */
+#titleLabel {
+    -fx-font-size: 24px;
+    -fx-font-family: "Segoe UI Semibold", Verdana, sans-serif;
+    -fx-text-fill: #eeeeee;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 3, 0.2, 0, 0);
+}
+
+/* Normal labels */
+.label {
+    -fx-font-family: Verdana, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #cccccc;
+}
+
+/* TextFields and PasswordFields */
+.text-field, .password-field {
+    -fx-background-color: #333333;
+    -fx-text-fill: #eeeeee;
+    -fx-prompt-text-fill: #888888;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.7), 2, 0.1, 0, 0);
+}
+
+/* Buttons base style */
+.button {
+    -fx-background-radius: 5;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 4, 0.2, 0, 0);
+    -fx-cursor: hand;
+    -fx-padding: 6 15 6 15;
+}
+
+/* Specific button colors */
+#loginButton {
+    -fx-background-color: #4a90e2;
+}
+
+#signUpButton {
+    -fx-background-color: #7b7b7b;
+}
+
+#adminButton {
+    -fx-background-color: #d9534f;
+}
+
+
+/* Hover effects */
+#loginButton:hover {
+    -fx-background-color: #357abd;
+}
+
+#signUpButton:hover {
+    -fx-background-color: #5a5a5a;
+}
+
+#adminButton:hover {
+    -fx-background-color: #b8322f;
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controller.AdminController"
+            prefWidth="500" prefHeight="400" styleClass="anchor-pane"
+            stylesheets="@../css/admin-style.css">
+    <children>
+        <Label text="Admin Panel" layoutX="20" layoutY="20" style="-fx-font-size: 18px;"/>
+        <TextArea fx:id="usersArea" layoutX="20" layoutY="60" prefWidth="460" prefHeight="280" editable="false"/>
+        <Button text="Back to Login" layoutX="355" layoutY="350" onAction="#goBack"/>
+    </children>
+</AnchorPane>

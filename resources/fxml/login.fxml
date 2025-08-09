@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controller.LoginController"
+            prefWidth="400" prefHeight="300" styleClass="anchor-pane">
+
+    <children>
+        <Label fx:id="titleLabel" text="SmartCare" layoutX="150" layoutY="30" />
+
+        <Label text="Username:" layoutX="50" layoutY="90"/>
+        <TextField fx:id="usernameField" layoutX="130" layoutY="85" prefWidth="200"/>
+
+        <Label text="Password:" layoutX="50" layoutY="140"/>
+        <PasswordField fx:id="passwordField" layoutX="130" layoutY="135" prefWidth="200"/>
+
+        <Button fx:id="loginButton" text="Login" layoutX="110" layoutY="190" onAction="#handleLogin"/>
+        <Label text="or" layoutX="185" layoutY="195"/>
+        <Button fx:id="signUpButton" text="Sign Up" layoutX="210" layoutY="190" onAction="#goToSignUp"/>
+        <Button fx:id="adminButton" text="Admin" layoutX="320" layoutY="260" onAction="#handleAdmin"/>
+    </children>
+</AnchorPane>

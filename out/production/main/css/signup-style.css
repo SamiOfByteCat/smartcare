@@ -1,0 +1,58 @@
+/* Root pane style */
+.anchor-pane {
+    -fx-background-color: linear-gradient(to bottom right, #1e1e1e, #121212);
+    -fx-font-family: "Segoe UI Semibold", Verdana, sans-serif;
+}
+
+/* Title Label */
+#titleLabel {
+    -fx-font-size: 22px;
+    -fx-text-fill: #e0e0e0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.7), 3, 0, 0, 0);
+}
+
+/* All labels */
+.label {
+    -fx-text-fill: #bbbbbb;
+    -fx-font-size: 14px;
+}
+
+/* Text fields and password fields */
+.text-field, .password-field {
+    -fx-background-color: #333333;
+    -fx-text-fill: #eeeeee;
+    -fx-prompt-text-fill: #888888;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-font-size: 14px;
+    -fx-padding: 5 10 5 10;
+    -fx-border-color: #555555;
+}
+
+/* Buttons styling */
+.button {
+    -fx-background-radius: 5;
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-cursor: hand;
+    -fx-padding: 8 20 8 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 4, 0.1, 0, 0);
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Button hover effect */
+.button:hover {
+    -fx-background-color: #357ABD;
+}
+
+/* Back button with different color */
+#backButton {
+    -fx-background-color: #777777;
+}
+
+#backButton:hover {
+    -fx-background-color: #555555;
+}
